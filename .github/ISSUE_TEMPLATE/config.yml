@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Synctally community
+    url: https://synctally.eu/community
+    about: Ask public questions and join general discussion.
+  - name: Install Help
+    url: https://synctally.eu/community/install-help
+    about: Get Docker and Unraid installation guidance.
+  - name: Feature Ideas
+    url: https://synctally.eu/community/feature-requests
+    about: Suggest and discuss product ideas publicly.
+  - name: Private-beta feedback
+    url: https://synctally.eu/beta/community
+    about: Authorised testers can report beta findings in the gated workspace.
+  - name: Private security reporting
+    url: https://synctally.eu/security
+    about: Report suspected vulnerabilities privately, never through a public issue.
